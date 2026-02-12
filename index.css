@@ -13,28 +13,51 @@ body {
 }
 .anaDiv {
     background-color: lightcyan;
-    padding: 50px; /*yazılarla birleşmesin*/ 
-    border: 2px solid black; /*duvar rengi*/
+    padding: 30px; /*yazılarla birleşmesin*/ 
+    border: 2px solid rgb(44, 44, 44); /*duvar rengi*/
     height: 50ch; /*ekranın yarısını kaplasın*/
     display: flex; /*flex olur fln*/
     justify-content: center; /*ortala*/
     align-items: center; /*içindekileri ortalıyo heralde*/
-    opacity: 50%;
     flex-direction: column;
+    background-color: black;
+    border-style: dotted;
 }
 h3 {
     font-family: 'Montserrat', sans-serif; /*yazı türü montserrat(en sevdiğim font)*/
     font-weight: bold; /*kalın yazı*/
     color: rgb(140, 0, 252) /*renk*/
-    opacity: 0; /* Set opacity to fully visible */
 }
 #yazılar /* id ile seçme*/
 {
+    color:aquamarine;
     font-family: Arial, sans-serif;
     font-weight: 600;
 }
 .dugmeler /*class ile seçme*/
 {
+    color: whitesmoke;
+    padding: 20px;
     align-items: center;
-    display: flex;
+}
+button
+{
+    background-color: bisque;
+    border-color: gray;
+    border-radius: 30%;
+    font-size: large;
+    padding: 5px 10px;
+    cursor: pointer;
+}
+.p {
+    color: gray;
+}
+#mrb
+{
+    height: auto; /*yüksekli*/
+    width: 250px; /*genişlik*/
+    color: chartreuse; /*renk*/
+    text-align: center; /*yazılar ortalasın*/
+    font-style: italic; /* italik güzel olur dedim*/
+    font-weight: bolder; /*font genişletir(fark olmadı gerçi)*/
 }
