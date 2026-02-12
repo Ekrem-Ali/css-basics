@@ -1,15 +1,40 @@
 body {
     background-color: lightblue; /*arka plan rengi*/
+    background-image: url("bg.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: repeat-y;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    min-height: 100ch;
+    margin: 0;
+
 }
 .anaDiv {
     background-color: lightcyan;
-    padding: 30px; /*yazılarla birleşmesin*/ 
+    padding: 50px; /*yazılarla birleşmesin*/ 
     border: 2px solid black; /*duvar rengi*/
     height: 50ch; /*ekranın yarısını kaplasın*/
+    display: flex; /*flex olur fln*/
+    justify-content: center; /*ortala*/
+    align-items: center; /*içindekileri ortalıyo heralde*/
+    opacity: 50%;
+    flex-direction: column;
 }
 h3 {
-    
     font-family: 'Montserrat', sans-serif; /*yazı türü montserrat(en sevdiğim font)*/
     font-weight: bold; /*kalın yazı*/
     color: rgb(140, 0, 252) /*renk*/
+    opacity: 0; /* Set opacity to fully visible */
+}
+#yazılar /* id ile seçme*/
+{
+    font-family: Arial, sans-serif;
+    font-weight: 600;
+}
+.dugmeler /*class ile seçme*/
+{
+    align-items: center;
+    display: flex;
 }
