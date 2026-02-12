@@ -1,0 +1,15 @@
+body {
+    background-color: lightblue; /*arka plan rengi*/
+}
+.anaDiv {
+    background-color: lightcyan;
+    padding: 30px; /*yazılarla birleşmesin*/ 
+    border: 2px solid black; /*duvar rengi*/
+    height: 50ch; /*ekranın yarısını kaplasın*/
+}
+h3 {
+    
+    font-family: 'Montserrat', sans-serif; /*yazı türü montserrat(en sevdiğim font)*/
+    font-weight: bold; /*kalın yazı*/
+    color: rgb(140, 0, 252) /*renk*/
+}
